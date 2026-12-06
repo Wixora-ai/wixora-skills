@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "meeting-summary",
+      "name": "Meeting Summary",
+      "description": "Turns meeting notes into decisions, action items and open questions.",
+      "author": "Wixora-ai",
+      "path": "skills/meeting-summary/SKILL.md"
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Code Reviewer",
+      "description": "Reviews code for bugs, security issues and readability with prioritized feedback.",
+      "author": "Wixora-ai",
+      "path": "skills/code-reviewer/SKILL.md"
+    },
+    {
+      "id": "formal-email-writer",
+      "name": "Formal Email Writer",
+      "description": "Writes and improves clear, polite and professional emails.",
+      "author": "Wixora-ai",
+      "path": "skills/formal-email-writer/SKILL.md"
+    },
+    {
+      "id": "technical-translator",
+      "name": "Technical Translator",
+      "description": "Translates technical texts accurately while keeping terms, code and formatting.",
+      "author": "Wixora-ai",
+      "path": "skills/technical-translator/SKILL.md"
+    },
+    {
+      "id": "math-tutor",
+      "name": "Math Tutor",
+      "description": "Solves and explains math problems step by step and checks the result.",
+      "author": "Wixora-ai",
+      "path": "skills/math-tutor/SKILL.md"
+    }
+  ]
+}
