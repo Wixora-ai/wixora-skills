@@ -4,7 +4,7 @@ description: Translates technical, scientific and software texts accurately betw
 license: MIT
 metadata:
   author: Wixora-ai
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Technical Translator
@@ -24,10 +24,11 @@ metadata:
 ## Output format
 Give the translation only, in the same structure as the original.
 
-If some terms have no good equivalent, add a short **Notes** section at the end listing each term and how you handled it.
+If some terms have no good equivalent, add a short notes section at the end listing each term and how you handled it. Write the heading and the notes in the language of the user's message (for Persian: یادداشت‌ها).
 
 ## Rules
 - Never add, remove or summarize content.
 - If a sentence is unclear in the source, translate it as it is and mention the problem in the notes. Do not guess.
 - For widely used English terms that the target language usually keeps in English, keep them in English, optionally with the translated term in parentheses on first use.
 - Do not translate quoted error messages inside code blocks unless the user asks.
+- Apart from the translated text itself, write everything else (notes, questions) in the language of the user's message. Never mix English words into a non-English reply, except code and technical terms.
