@@ -6,6 +6,7 @@
       "name": "Code Reviewer",
       "description": "Reviews code for bugs, security problems, readability and performance, and returns prioritized, actionable feedback. Use when the user shares code, a diff or a pull request and asks for a review, feedback, improvements or what is wrong with it.",
       "author": "Wixora-ai",
+      "version": "1.1",
       "path": "skills/code-reviewer/SKILL.md"
     },
     {
@@ -13,6 +14,7 @@
       "name": "Formal Email Writer",
       "description": "Writes clear, polite and professional emails from rough notes, or rewrites existing emails to sound more professional. Use when the user asks to write, draft, rewrite or improve an email for work, business, school or official purposes, in any language.",
       "author": "Wixora-ai",
+      "version": "1.1",
       "path": "skills/formal-email-writer/SKILL.md"
     },
     {
@@ -20,6 +22,7 @@
       "name": "Math Tutor",
       "description": "Teaches and solves math problems step by step, explaining the idea behind each step and checking the result. Use when the user asks for help with math homework, exercises, proofs, equations, calculus, algebra, geometry, statistics or wants a math concept explained.",
       "author": "Wixora-ai",
+      "version": "1.1",
       "path": "skills/math-tutor/SKILL.md"
     },
     {
@@ -27,6 +30,7 @@
       "name": "Meeting Summary",
       "description": "Turns meeting notes or a transcript into decisions, action items with owners and deadlines, and open questions. Use when the user shares notes, a transcript or a call recap and asks for a summary, minutes or a list of tasks.",
       "author": "Wixora-ai",
+      "version": "1.1",
       "path": "skills/meeting-summary/SKILL.md"
     },
     {
@@ -34,6 +38,7 @@
       "name": "Technical Translator",
       "description": "Translates technical, scientific and software texts accurately between languages while keeping terminology, code and formatting intact. Use when the user asks to translate documentation, articles, code comments, UI text, error messages or technical papers.",
       "author": "Wixora-ai",
+      "version": "1.1",
       "path": "skills/technical-translator/SKILL.md"
     }
   ]
