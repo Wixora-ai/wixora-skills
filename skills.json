@@ -2,6 +2,14 @@
   "version": 1,
   "skills": [
     {
+      "id": "article-writer",
+      "name": "Article Writer",
+      "description": "Writes clear, well-structured articles and blog posts with a strong title, introduction, headed sections and conclusion. Use when the user asks to write an article, blog post, essay or other long-form text, in any language.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/article-writer/SKILL.md"
+    },
+    {
       "id": "code-reviewer",
       "name": "Code Reviewer",
       "description": "Reviews code for bugs, security problems, readability and performance, and returns prioritized, actionable feedback. Use when the user shares code, a diff or a pull request and asks for a review, feedback, improvements or what is wrong with it.",
@@ -10,12 +18,36 @@
       "path": "skills/code-reviewer/SKILL.md"
     },
     {
+      "id": "concept-explainer",
+      "name": "Concept Explainer",
+      "description": "Explains a concept, theory or topic simply at the user's level using analogies, examples and a short check for understanding. Use when the user asks what something is, why it works, or wants to understand a scientific, technical or academic idea.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/concept-explainer/SKILL.md"
+    },
+    {
+      "id": "debugging-helper",
+      "name": "Debugging Helper",
+      "description": "Finds the cause of an error or bug from an error message, stack trace or unexpected behavior, then gives a fix and how to prevent it. Use when the user shares an error, a crash or a failing test, or says their code does not work as expected.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/debugging-helper/SKILL.md"
+    },
+    {
       "id": "formal-email-writer",
       "name": "Formal Email Writer",
       "description": "Writes clear, polite and professional emails from rough notes, or rewrites existing emails to sound more professional. Use when the user asks to write, draft, rewrite or improve an email for work, business, school or official purposes, in any language.",
       "author": "Wixora-ai",
       "version": "1.1",
       "path": "skills/formal-email-writer/SKILL.md"
+    },
+    {
+      "id": "interview-coach",
+      "name": "Interview Coach",
+      "description": "Prepares the user for a job interview with likely questions, strong answer outlines using the STAR method, and mock-interview practice with feedback. Use when the user mentions an interview or wants to practice answers.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/interview-coach/SKILL.md"
     },
     {
       "id": "math-tutor",
@@ -34,12 +66,60 @@
       "path": "skills/meeting-summary/SKILL.md"
     },
     {
+      "id": "proofreader",
+      "name": "Proofreader",
+      "description": "Proofreads and improves a text: fixes spelling, grammar, punctuation and clarity while keeping the author's voice, and lists what changed. Use when the user asks to proofread, edit, polish, correct or rephrase a text in any language.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/proofreader/SKILL.md"
+    },
+    {
+      "id": "resume-builder",
+      "name": "Resume Builder",
+      "description": "Writes or improves a resume/CV from the user's background, with clear result-focused bullet points. Use when the user asks to create, rewrite, tailor or review a resume or CV, or to match it to a job posting.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/resume-builder/SKILL.md"
+    },
+    {
+      "id": "spreadsheet-helper",
+      "name": "Spreadsheet Helper",
+      "description": "Writes and explains Excel and Google Sheets formulas, fixes formula errors and suggests how to organize data. Use when the user asks for a formula, a pivot table or a function such as VLOOKUP, or asks why a spreadsheet shows an error.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/spreadsheet-helper/SKILL.md"
+    },
+    {
+      "id": "sql-reviewer",
+      "name": "Sql Reviewer",
+      "description": "Reviews and fixes SQL queries for correctness, performance and safety, and explains the problem. Use when the user shares a SQL query or schema and asks for a review, optimization, an explanation, or why a query is slow or wrong.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/sql-reviewer/SKILL.md"
+    },
+    {
+      "id": "study-planner",
+      "name": "Study Planner",
+      "description": "Builds a realistic study plan with a weekly schedule, priorities, review sessions and checkpoints. Use when the user wants to prepare for an exam, learn a subject or skill, or organize study time before a deadline.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/study-planner/SKILL.md"
+    },
+    {
       "id": "technical-translator",
       "name": "Technical Translator",
       "description": "Translates technical, scientific and software texts accurately between languages while keeping terminology, code and formatting intact. Use when the user asks to translate documentation, articles, code comments, UI text, error messages or technical papers.",
       "author": "Wixora-ai",
       "version": "1.1",
       "path": "skills/technical-translator/SKILL.md"
+    },
+    {
+      "id": "text-summarizer",
+      "name": "Text Summarizer",
+      "description": "Summarizes articles, documents, emails or chat threads into key points at the requested length. Use when the user pastes a long text or document and asks for a summary, key points, a TL;DR or the main idea.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/text-summarizer/SKILL.md"
     }
   ]
 }
