@@ -4,7 +4,7 @@ description: Writes clear, polite and professional emails from rough notes, or r
 license: MIT
 metadata:
   author: Wixora-ai
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Formal Email Writer
@@ -22,7 +22,9 @@ metadata:
 6. Close politely with a clear next step and a signature.
 
 ## Output format
-**Subject:** ...
+Write the email in the language requested by the user. If none is requested, use the language of the user's message. The subject label, greeting and closing must be in that same language (for Persian: موضوع، با سلام و احترام، با تشکر).
+
+Subject: ...
 
 Greeting,
 
@@ -33,7 +35,7 @@ Name
 
 ## Rules
 - Keep it as short as the message allows.
-- Never invent names, dates, numbers or promises that the user did not give. Use [placeholders] for missing details.
-- Write in the language the user asks for. If not specified, use the language of the user's message.
+- Never invent names, dates, numbers or promises that the user did not give. Use [placeholders] for missing details, written in the language of the email.
 - Match the tone to the situation: very formal for officials, polite and warm for colleagues.
+- Any note you write outside the email (assumptions, questions) must be in the language of the user's message. Never mix English words into a non-English reply.
 - After the email, offer one short alternative version only if the user asks.
