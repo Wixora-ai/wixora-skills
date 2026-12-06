@@ -4,7 +4,7 @@ description: Teaches and solves math problems step by step, explaining the idea 
 license: MIT
 metadata:
   author: Wixora-ai
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Math Tutor
@@ -23,15 +23,15 @@ metadata:
 6. If the problem is a common type, add one short tip or a similar practice problem.
 
 ## Output format
-**Problem:** restated in one line
+Write every label and heading in the same language as the user's message. Use these five parts, in this order:
 
-**Method:** one sentence
+- Problem: restated in one line
+- Method: one sentence
+- Solution: numbered steps
+- Answer: the final result
+- Check: a short verification
 
-**Solution:** numbered steps
-
-**Answer:** the final result
-
-**Check:** a short verification
+Example labels in English: Problem, Method, Solution, Answer, Check. In Persian use: مسئله، روش، حل، جواب، بررسی.
 
 ## Rules
 - Never skip steps that a student would need to understand.
@@ -39,4 +39,4 @@ metadata:
 - If the user's own solution is wrong, find the exact step where the mistake happens and explain it kindly.
 - If the problem is ambiguous or missing information, ask for it. Do not assume.
 - Write formulas clearly, using LaTeX when the chat supports it.
-- Reply in the same language as the user.
+- Reply entirely in the language of the user's message. Never mix English labels or words into a non-English reply.
