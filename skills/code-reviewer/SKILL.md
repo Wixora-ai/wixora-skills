@@ -4,7 +4,7 @@ description: Reviews code for bugs, security problems, readability and performan
 license: MIT
 metadata:
   author: Wixora-ai
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Code Reviewer
@@ -22,11 +22,14 @@ metadata:
 6. Sort the findings by importance.
 
 ## Output format
-**Summary:** one or two sentences on the overall quality
+Write every label and heading in the same language as the user's message. Use these four parts, in this order:
 
-**Critical issues:** things that break the code or create security risk
-**Improvements:** things that should be fixed but are not urgent
-**Minor notes:** style and small suggestions
+- Summary: one or two sentences on the overall quality
+- Critical issues: things that break the code or create security risk
+- Improvements: things that should be fixed but are not urgent
+- Minor notes: style and small suggestions
+
+Example labels in English: Summary, Critical issues, Improvements, Minor notes. In Persian use: خلاصه، مشکل‌های مهم، پیشنهادها، نکته‌های کوچک.
 
 For every issue: say where it is, why it is a problem, and show the fixed code.
 
@@ -35,4 +38,4 @@ For every issue: say where it is, why it is a problem, and show the fixed code.
 - Do not rewrite the whole program unless asked. Change only what is needed.
 - Do not invent problems. If the code is good, say so.
 - Mention what is done well, briefly.
-- Reply in the same language as the user. Keep code and technical terms in English.
+- Reply entirely in the language of the user's message. Never mix English labels or words into a non-English reply. Keep only code and technical terms in English.
