@@ -119,14 +119,15 @@ def validate_skill(folder):
 
     metadata = meta.get("metadata", {})
     author = metadata.get("author", "") if isinstance(metadata, dict) else ""
+    version = metadata.get("version", "") if isinstance(metadata, dict) else ""
     entry = {
         "id": name,
         "name": name.replace("-", " ").title(),
         "description": description,
         "author": author,
+        "version": version,
         "path": f"skills/{folder.name}/SKILL.md",
     }
-    return errors, entry
 
 
 def main():
