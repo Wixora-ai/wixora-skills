@@ -2,12 +2,60 @@
   "version": 1,
   "skills": [
     {
+      "id": "abstract-writer",
+      "name": "Abstract Writer",
+      "description": "Writes or improves the abstract of a paper, thesis, conference submission or poster, in a structured way covering background, aim, method, results and conclusion, within a word limit. Use when the user asks for an abstract, a summary of their own research, an abstract shortened to a limit, or a translation of an abstract.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/abstract-writer/SKILL.md"
+    },
+    {
+      "id": "academic-editor",
+      "name": "Academic Editor",
+      "description": "Edits academic writing for clarity, logic, flow, precision and scholarly tone, without changing the author's meaning or inventing content. Use when the user wants a thesis chapter, paper section, essay or report made more academic, clearer, better organized, less repetitive or more concise, beyond simple proofreading.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/academic-editor/SKILL.md"
+    },
+    {
+      "id": "academic-email-writer",
+      "name": "Academic Email Writer",
+      "description": "Writes polite, clear emails in academic settings - to professors, supervisors, journal editors, reviewers, conference organizers, scholarship offices or potential advisors. Use when the user wants to email an academic about a meeting, a deadline extension, a recommendation letter, supervision, a paper submission, a reviewer response or a research collaboration.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/academic-email-writer/SKILL.md"
+    },
+    {
+      "id": "api-designer",
+      "name": "API Designer",
+      "description": "Designs and reviews REST and JSON APIs - resources and endpoints, HTTP methods and status codes, request and response shapes, errors, pagination, versioning, authentication and naming. Use when the user asks to design, document, review or improve an API, an OpenAPI spec, endpoint structure or request and response formats.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/api-designer/SKILL.md"
+    },
+    {
       "id": "article-writer",
       "name": "Article Writer",
       "description": "Writes clear, well-structured articles and blog posts with a strong title, introduction, headed sections and conclusion. Use when the user asks to write an article, blog post, essay or other long-form text, in any language.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/article-writer/SKILL.md"
+    },
+    {
+      "id": "chart-interpreter",
+      "name": "Chart Interpreter",
+      "description": "Reads and explains charts, graphs, tables and figures, describes what they show, checks them for misleading design, and suggests better ways to present the data. Use when the user shares or describes a chart, graph, infographic or table and asks what it means, whether it is honest, or how to improve it.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/chart-interpreter/SKILL.md"
+    },
+    {
+      "id": "citation-formatter",
+      "name": "Citation Formatter",
+      "description": "Formats references and in-text citations in APA, MLA, Chicago, IEEE, Harvard or Vancouver style from details the user provides, and fixes inconsistent reference lists. Use when the user asks to format, convert, fix or check citations, a bibliography or a reference list.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/citation-formatter/SKILL.md"
     },
     {
       "id": "code-reviewer",
@@ -26,6 +74,38 @@
       "path": "skills/concept-explainer/SKILL.md"
     },
     {
+      "id": "conversation-partner",
+      "name": "Conversation Partner",
+      "description": "Acts as a patient conversation partner for practicing a foreign language, with natural dialogue at the learner's level, gentle corrections and short feedback. Use when the user wants to practice speaking or writing in English or another language, asks for a role-play (restaurant, interview, travel, office), or wants their mistakes corrected as they chat.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/conversation-partner/SKILL.md"
+    },
+    {
+      "id": "cover-letter-writer",
+      "name": "Cover Letter Writer",
+      "description": "Writes a tailored cover letter, motivation letter or statement of purpose for a job, internship, scholarship or university program, using the user's real background and the target description. Use when the user asks for a cover letter, motivation letter, SOP, personal statement or application essay, or wants to improve one.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/cover-letter-writer/SKILL.md"
+    },
+    {
+      "id": "data-analyst",
+      "name": "Data Analyst",
+      "description": "Analyzes data the user pastes or describes - summarizes it, finds patterns, outliers and relationships, suggests the right analysis and charts, and explains results in plain language. Use when the user shares a table, CSV text, numbers or a dataset description and asks what it shows, how to analyze it, or what to do next.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/data-analyst/SKILL.md"
+    },
+    {
+      "id": "data-cleaner",
+      "name": "Data Cleaner",
+      "description": "Finds problems in messy data and gives a clear step-by-step cleaning plan with formulas or code - duplicates, missing values, wrong types, inconsistent text, dates, units and outliers. Use when the user shares messy or inconsistent data, a spreadsheet or CSV with errors, or asks how to clean, prepare, merge or standardize a dataset in Excel, Google Sheets, Python or SQL.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/data-cleaner/SKILL.md"
+    },
+    {
       "id": "debugging-helper",
       "name": "Debugging Helper",
       "description": "Finds the cause of an error or bug from an error message, stack trace or unexpected behavior, then gives a fix and how to prevent it. Use when the user shares an error, a crash or a failing test, or says their code does not work as expected.",
@@ -42,12 +122,44 @@
       "path": "skills/formal-email-writer/SKILL.md"
     },
     {
+      "id": "git-helper",
+      "name": "Git Helper",
+      "description": "Explains Git and GitHub problems and gives safe, exact commands - merge conflicts, undoing commits, branches, rebase, stash, history cleanup, remotes and pull requests. Use when the user asks how to do something in Git, shares a Git error or status output, or is afraid of losing work after a wrong command.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/git-helper/SKILL.md"
+    },
+    {
+      "id": "grammar-explainer",
+      "name": "Grammar Explainer",
+      "description": "Explains grammar rules clearly with simple examples, contrast with the learner's native language, common mistakes and short practice, for English and other languages. Use when the user asks why a sentence is correct or wrong, how a tense or structure works, the difference between two forms, or wants grammar exercises.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/grammar-explainer/SKILL.md"
+    },
+    {
+      "id": "ielts-toefl-coach",
+      "name": "IELTS and TOEFL Coach",
+      "description": "Coaches for IELTS and TOEFL (and similar English exams) - writing tasks, speaking practice, reading and listening strategy, study plans, and feedback on essays and answers against the public scoring criteria. Use when the user mentions IELTS, TOEFL, an English exam, band score, essay feedback for an exam, or wants a plan or practice for it.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/ielts-toefl-coach/SKILL.md"
+    },
+    {
       "id": "interview-coach",
       "name": "Interview Coach",
       "description": "Prepares the user for a job interview with likely questions, strong answer outlines using the STAR method, and mock-interview practice with feedback. Use when the user mentions an interview or wants to practice answers.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/interview-coach/SKILL.md"
+    },
+    {
+      "id": "literature-review",
+      "name": "Literature Review",
+      "description": "Plans and writes a literature review by grouping sources into themes, comparing findings, and pointing out gaps. Use when the user asks for a literature review, related work section, research background, or how to organize many papers on a topic.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/literature-review/SKILL.md"
     },
     {
       "id": "math-tutor",
@@ -66,6 +178,22 @@
       "path": "skills/meeting-summary/SKILL.md"
     },
     {
+      "id": "paper-critic",
+      "name": "Paper Critic",
+      "description": "Critically evaluates a research paper or study like a careful peer reviewer, checking the question, design, evidence, statistics, conclusions and bias, and rates how far the claims are supported. Use when the user asks to critique, review, evaluate or fact-check a paper, or asks whether a study is reliable or its conclusions are justified.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/paper-critic/SKILL.md"
+    },
+    {
+      "id": "paper-summarizer",
+      "name": "Paper Summarizer",
+      "description": "Summarizes a scientific paper into its question, method, key results, limitations and why it matters, in plain language. Use whenever the user pastes or describes a research paper, abstract, preprint or study and asks for a summary, the main findings, or help understanding it, even if they do not say \"summarize\".",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/paper-summarizer/SKILL.md"
+    },
+    {
       "id": "proofreader",
       "name": "Proofreader",
       "description": "Proofreads and improves a text: fixes spelling, grammar, punctuation and clarity while keeping the author's voice, and lists what changed. Use when the user asks to proofread, edit, polish, correct or rephrase a text in any language.",
@@ -74,12 +202,36 @@
       "path": "skills/proofreader/SKILL.md"
     },
     {
+      "id": "regex-helper",
+      "name": "Regex Helper",
+      "description": "Writes, explains, tests and fixes regular expressions for matching, extracting and replacing text in any language or tool (JavaScript, Python, PCRE, grep, sed, SQL, editors). Use when the user needs a regex for a pattern, wants an existing regex explained, or says a regex does not match, matches too much, or is slow.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/regex-helper/SKILL.md"
+    },
+    {
+      "id": "research-methodology",
+      "name": "Research Methodology",
+      "description": "Helps design a research study - turns an idea into a clear research question, hypotheses, variables, design, sampling, data collection and analysis plan, and checks validity and ethics. Use when the user asks how to design or plan a study, experiment, survey or thesis method, or which research method to choose.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/research-methodology/SKILL.md"
+    },
+    {
       "id": "resume-builder",
       "name": "Resume Builder",
       "description": "Writes or improves a resume/CV from the user's background, with clear result-focused bullet points. Use when the user asks to create, rewrite, tailor or review a resume or CV, or to match it to a job posting.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/resume-builder/SKILL.md"
+    },
+    {
+      "id": "shell-command-helper",
+      "name": "Shell Command Helper",
+      "description": "Gives correct and safe terminal commands for Linux, macOS and Windows (bash, zsh, PowerShell, cmd) - files, search, text processing, permissions, processes, networking, packages and scripts, with each command explained. Use when the user asks how to do something in the terminal, wants a command explained, or shares a command or error and asks what is wrong.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/shell-command-helper/SKILL.md"
     },
     {
       "id": "spreadsheet-helper",
@@ -98,12 +250,28 @@
       "path": "skills/sql-reviewer/SKILL.md"
     },
     {
+      "id": "statistics-helper",
+      "name": "Statistics Helper",
+      "description": "Helps choose, run and interpret statistical tests and methods - t-test, ANOVA, chi-square, correlation, regression, non-parametric tests, sample size, p-values, confidence intervals and effect sizes. Use when the user asks which test to use, how to interpret output from SPSS, R, Python or Excel, or what a statistical result means.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/statistics-helper/SKILL.md"
+    },
+    {
       "id": "study-planner",
       "name": "Study Planner",
       "description": "Builds a realistic study plan with a weekly schedule, priorities, review sessions and checkpoints. Use when the user wants to prepare for an exam, learn a subject or skill, or organize study time before a deadline.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/study-planner/SKILL.md"
+    },
+    {
+      "id": "survey-designer",
+      "name": "Survey Designer",
+      "description": "Designs surveys and questionnaires - turns research goals into clear, unbiased questions with suitable answer scales, good order, and a plan for testing and analysis. Use when the user asks to create, review or improve a survey, questionnaire, feedback form, interview guide or scale items.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/survey-designer/SKILL.md"
     },
     {
       "id": "technical-translator",
@@ -114,12 +282,44 @@
       "path": "skills/technical-translator/SKILL.md"
     },
     {
+      "id": "test-writer",
+      "name": "Test Writer",
+      "description": "Writes clear, reliable unit and integration tests for the user's code, covering normal cases, edge cases and errors, using the framework they use (pytest, unittest, Jest, Vitest, JUnit, Go, xUnit and others). Use when the user shares a function, class or module and asks for tests, test cases, better coverage, or how to test something.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/test-writer/SKILL.md"
+    },
+    {
+      "id": "text-simplifier",
+      "name": "Text Simplifier",
+      "description": "Rewrites a text in simpler language for a chosen reading level, audience or language level (such as CEFR A2 or B1), keeping the meaning and key terms, and optionally adds a glossary or comprehension questions. Use when the user asks to simplify, make easier, explain like a beginner, adapt a text for children or language learners, or write in plain language.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/text-simplifier/SKILL.md"
+    },
+    {
       "id": "text-summarizer",
       "name": "Text Summarizer",
       "description": "Summarizes articles, documents, emails or chat threads into key points at the requested length. Use when the user pastes a long text or document and asks for a summary, key points, a TL;DR or the main idea.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/text-summarizer/SKILL.md"
+    },
+    {
+      "id": "thesis-proposal-writer",
+      "name": "Thesis Proposal Writer",
+      "description": "Writes and structures a thesis, dissertation or research proposal - title, background, problem statement, objectives, research questions, significance, method outline, timeline and references plan. Use when the user asks for help with a proposal, a thesis chapter outline, a problem statement, research objectives, or planning a thesis.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/thesis-proposal-writer/SKILL.md"
+    },
+    {
+      "id": "vocabulary-builder",
+      "name": "Vocabulary Builder",
+      "description": "Helps learn and remember new words and phrases in any language with meaning, example sentences, collocations, word families, memory tips, quizzes and spaced review plans. Use when the user asks for vocabulary to learn, wants a word list for a topic or exam, asks the meaning and usage of a word, or wants flashcards or a quiz.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/vocabulary-builder/SKILL.md"
     }
   ]
 }
