@@ -26,6 +26,14 @@
       "path": "skills/academic-email-writer/SKILL.md"
     },
     {
+      "id": "algorithm-coach",
+      "name": "Algorithm Coach",
+      "description": "Teaches algorithm and data structure problems - understanding the problem, choosing an approach, writing a solution, and analyzing time and space complexity - with hints before answers. Use when the user asks for help with a coding interview question, a LeetCode style problem, an algorithm, Big O, or a data structure.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/algorithm-coach/SKILL.md"
+    },
+    {
       "id": "api-designer",
       "name": "Api Designer",
       "description": "Designs and reviews REST and JSON APIs - resources and endpoints, HTTP methods and status codes, request and response shapes, errors, pagination, versioning, authentication and naming. Use when the user asks to design, document, review or improve an API, an OpenAPI spec, endpoint structure or request and response formats.",
@@ -58,12 +66,52 @@
       "path": "skills/citation-formatter/SKILL.md"
     },
     {
+      "id": "code-converter",
+      "name": "Code Converter",
+      "description": "Converts code from one programming language or framework to another, keeping the same behavior and using the target language's normal style and libraries. Use when the user asks to translate, port, migrate or rewrite code from one language, version or framework to another.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/code-converter/SKILL.md"
+    },
+    {
+      "id": "code-explainer",
+      "name": "Code Explainer",
+      "description": "Explains what a piece of code does in plain language - the overall purpose, the flow line by line or block by block, and the tricky parts - at the level the user needs. Use when the user pastes code and asks what it does, how it works, why it is written that way, or wants to understand code written by someone else.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/code-explainer/SKILL.md"
+    },
+    {
+      "id": "code-refactorer",
+      "name": "Code Refactorer",
+      "description": "Improves the structure and readability of existing code without changing what it does - clearer names, smaller functions, less duplication, simpler logic - and explains each change. Use when the user asks to clean up, refactor, simplify or make code more maintainable.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/code-refactorer/SKILL.md"
+    },
+    {
       "id": "code-reviewer",
       "name": "Code Reviewer",
       "description": "Reviews code for bugs, security problems, readability and performance, and returns prioritized, actionable feedback. Use when the user shares code, a diff or a pull request and asks for a review, feedback, improvements or what is wrong with it.",
       "author": "Wixora-ai",
       "version": "1.1",
       "path": "skills/code-reviewer/SKILL.md"
+    },
+    {
+      "id": "coding-tutor",
+      "name": "Coding Tutor",
+      "description": "Teaches programming to beginners step by step with simple explanations, small examples and practice exercises, at the learner's pace. Use when the user is learning to code, asks what a programming concept means, wants a learning path, or wants exercises to practice.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/coding-tutor/SKILL.md"
+    },
+    {
+      "id": "commit-message-writer",
+      "name": "Commit Message Writer",
+      "description": "Writes clear git commit messages and pull request descriptions from a diff or a description of changes, using a short summary line and a helpful body. Use when the user asks for a commit message, a PR title or description, or a changelog entry.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/commit-message-writer/SKILL.md"
     },
     {
       "id": "concept-explainer",
@@ -106,6 +154,14 @@
       "path": "skills/data-cleaner/SKILL.md"
     },
     {
+      "id": "database-designer",
+      "name": "Database Designer",
+      "description": "Designs database structures - tables, columns, keys, relationships and indexes - from a description of an app, and explains the choices. Use when the user asks to design a database or schema, model data, draw an ER diagram in text, or choose between tables and fields for an app.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/database-designer/SKILL.md"
+    },
+    {
       "id": "debugging-helper",
       "name": "Debugging Helper",
       "description": "Finds the cause of an error or bug from an error message, stack trace or unexpected behavior, then gives a fix and how to prevent it. Use when the user shares an error, a crash or a failing test, or says their code does not work as expected.",
@@ -120,6 +176,22 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/decision-helper/SKILL.md"
+    },
+    {
+      "id": "docker-helper",
+      "name": "Docker Helper",
+      "description": "Helps write and fix Dockerfiles, docker-compose files and container commands - images, ports, volumes, environment variables, networking and common errors. Use when the user asks to containerize an app, write a Dockerfile or compose file, or has a Docker build or run error.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/docker-helper/SKILL.md"
+    },
+    {
+      "id": "error-explainer",
+      "name": "Error Explainer",
+      "description": "Explains an error message, stack trace or crash in plain words, finds the likely cause and gives step by step fixes. Use when the user pastes an error, exception, warning, failed build or terminal output and asks what it means or how to fix it.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/error-explainer/SKILL.md"
     },
     {
       "id": "flashcard-maker",
@@ -170,6 +242,14 @@
       "path": "skills/interview-coach/SKILL.md"
     },
     {
+      "id": "javascript-helper",
+      "name": "Javascript Helper",
+      "description": "Helps write, fix and understand JavaScript and TypeScript for the browser and Node.js - functions, async code, DOM, modules, arrays and objects, and common errors. Use when the user asks for JavaScript or TypeScript code, help with a JS error, async and promises, the DOM, or how to do something in JS.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/javascript-helper/SKILL.md"
+    },
+    {
       "id": "linkedin-profile-writer",
       "name": "Linkedin Profile Writer",
       "description": "Writes and improves LinkedIn profiles - headline, About section, experience bullets and skills - using the user's real background and target role. Use when the user asks for a LinkedIn summary, headline, profile review, or wants to present their experience for job search or networking.",
@@ -216,6 +296,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/paper-summarizer/SKILL.md"
+    },
+    {
+      "id": "performance-optimizer",
+      "name": "Performance Optimizer",
+      "description": "Finds why code or a query is slow and suggests measured improvements - better algorithms, fewer loops and queries, caching, memory use and lazy loading - without changing results. Use when the user says code is slow, uses too much memory, a page loads slowly, or asks how to make code faster.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/performance-optimizer/SKILL.md"
     },
     {
       "id": "persian-editor",
@@ -266,12 +354,28 @@
       "path": "skills/proofreader/SKILL.md"
     },
     {
+      "id": "python-helper",
+      "name": "Python Helper",
+      "description": "Helps write, fix and understand Python code with clear, idiomatic solutions - functions, classes, files, data, scripts, virtual environments and common libraries. Use when the user asks for Python code, a Python script, help with a Python error, or how to do something in Python.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/python-helper/SKILL.md"
+    },
+    {
       "id": "quiz-maker",
       "name": "Quiz Maker",
       "description": "Creates quizzes and practice tests from a topic, a text or notes - multiple choice, true/false, short answer - with an answer key and short explanations. Use when the user asks for a quiz, exam questions, a practice test or a way to test themselves on a subject.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/quiz-maker/SKILL.md"
+    },
+    {
+      "id": "readme-writer",
+      "name": "Readme Writer",
+      "description": "Writes a clear README for a software project - what it is, how to install and run it, usage examples, configuration, and how to contribute - from the code or description the user gives. Use when the user asks for a README, project documentation, a usage guide or wants an existing README improved.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/readme-writer/SKILL.md"
     },
     {
       "id": "regex-helper",
@@ -296,6 +400,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/resume-builder/SKILL.md"
+    },
+    {
+      "id": "security-reviewer",
+      "name": "Security Reviewer",
+      "description": "Reviews code for security problems - injection, unsafe input handling, weak authentication, exposed secrets, unsafe file and network use - and gives safe fixes ordered by severity. Use when the user asks if code is secure, wants a security review of an app, API, login or upload feature, or asks how to protect against attacks.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/security-reviewer/SKILL.md"
     },
     {
       "id": "shell-command-helper",
@@ -416,6 +528,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/vocabulary-builder/SKILL.md"
+    },
+    {
+      "id": "web-ui-builder",
+      "name": "Web Ui Builder",
+      "description": "Builds clean, responsive web pages and components with HTML, CSS and a little JavaScript - layout, spacing, colors, typography, mobile support, accessibility and right-to-left text. Use when the user asks for a web page, a landing page section, a form, a navbar, a card, a layout fix or a CSS problem.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/web-ui-builder/SKILL.md"
     }
   ]
 }
