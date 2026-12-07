@@ -26,6 +26,14 @@
       "path": "skills/academic-email-writer/SKILL.md"
     },
     {
+      "id": "algebra-solver",
+      "name": "Algebra Solver",
+      "description": "Solves and explains algebra problems - linear and quadratic equations, inequalities, systems, factoring, polynomials, fractions, exponents, logarithms and absolute values - step by step with a check of every answer. Use when the user needs to solve, simplify, factor or expand an expression, or asks how to solve an equation or inequality.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/algebra-solver/SKILL.md"
+    },
+    {
       "id": "algorithm-coach",
       "name": "Algorithm Coach",
       "description": "Teaches algorithm and data structure problems - understanding the problem, choosing an approach, writing a solution, and analyzing time and space complexity - with hints before answers. Use when the user asks for help with a coding interview question, a LeetCode style problem, an algorithm, Big O, or a data structure.",
@@ -48,6 +56,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/article-writer/SKILL.md"
+    },
+    {
+      "id": "calculus-helper",
+      "name": "Calculus Helper",
+      "description": "Helps with calculus - limits, continuity, derivatives, integrals, series, optimization, related rates and area and volume problems - choosing the right rule, showing each step and checking the result. Use when the user asks to differentiate, integrate, find a limit, test a series, find maximum or minimum values, or understand a calculus concept.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/calculus-helper/SKILL.md"
     },
     {
       "id": "chart-interpreter",
@@ -178,6 +194,22 @@
       "path": "skills/decision-helper/SKILL.md"
     },
     {
+      "id": "differential-equations-helper",
+      "name": "Differential Equations Helper",
+      "description": "Helps solve and understand differential equations - separable, linear first order, exact, second order with constant coefficients, undetermined coefficients, initial value problems, Laplace transforms and simple modeling - with the right method and a check. Use when the user asks to solve an ODE, an initial value problem, or to model growth, decay, motion or circuits with a differential equation.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/differential-equations-helper/SKILL.md"
+    },
+    {
+      "id": "discrete-math-helper",
+      "name": "Discrete Math Helper",
+      "description": "Helps with discrete mathematics - logic, sets, relations and functions, graphs and trees, recurrences, modular arithmetic basics and combinatorial arguments - with clear definitions and worked steps. Use when the user asks about truth tables, set operations, graph problems, recurrence relations, relations, or topics from a discrete math or computer science course.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/discrete-math-helper/SKILL.md"
+    },
+    {
       "id": "docker-helper",
       "name": "Docker Helper",
       "description": "Helps write and fix Dockerfiles, docker-compose files and container commands - images, ports, volumes, environment variables, networking and common errors. Use when the user asks to containerize an app, write a Dockerfile or compose file, or has a Docker build or run error.",
@@ -208,6 +240,22 @@
       "author": "Wixora-ai",
       "version": "1.1",
       "path": "skills/formal-email-writer/SKILL.md"
+    },
+    {
+      "id": "formula-sheet-maker",
+      "name": "Formula Sheet Maker",
+      "description": "Creates a clean formula sheet or summary of key definitions, theorems and rules for a math topic or course, with conditions of use and a short example for each. Use when the user asks for a formula sheet, a cheat sheet, a summary of formulas, or a quick reference for a math subject.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/formula-sheet-maker/SKILL.md"
+    },
+    {
+      "id": "geometry-helper",
+      "name": "Geometry Helper",
+      "description": "Helps with plane and solid geometry, trigonometry and coordinate geometry - angles, triangles, circles, areas, volumes, similarity, the Pythagorean theorem, trigonometric ratios, lines and conics - with a clear description of the figure and each reasoning step. Use when the user asks a geometry problem, a proof about a figure, an area or volume, or a trigonometry or coordinate problem.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/geometry-helper/SKILL.md"
     },
     {
       "id": "git-helper",
@@ -250,6 +298,14 @@
       "path": "skills/javascript-helper/SKILL.md"
     },
     {
+      "id": "linear-algebra-helper",
+      "name": "Linear Algebra Helper",
+      "description": "Helps with linear algebra - matrices, systems of equations, row reduction, determinants, inverses, vector spaces, rank, eigenvalues and eigenvectors, diagonalization and orthogonality - with clear steps and checks. Use when the user works with matrices or vectors, solves a linear system, or asks about span, basis, rank, eigenvalues or transformations.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/linear-algebra-helper/SKILL.md"
+    },
+    {
       "id": "linkedin-profile-writer",
       "name": "Linkedin Profile Writer",
       "description": "Writes and improves LinkedIn profiles - headline, About section, experience bullets and skills - using the user's real background and target role. Use when the user asks for a LinkedIn summary, headline, profile review, or wants to present their experience for job search or networking.",
@@ -266,6 +322,22 @@
       "path": "skills/literature-review/SKILL.md"
     },
     {
+      "id": "math-exam-prep",
+      "name": "Math Exam Prep",
+      "description": "Prepares a student for a math exam with a study plan, a topic checklist, practice problems from easy to hard, a mistake log and a last-week routine. Use when the user has a math test, final exam, entrance exam or competition coming and asks how to study, what to practice or how to organize the time.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/math-exam-prep/SKILL.md"
+    },
+    {
+      "id": "math-olympiad-coach",
+      "name": "Math Olympiad Coach",
+      "description": "Coaches students on olympiad and competition math - how to start a hard problem, try small cases, find invariants, use symmetry and extremal ideas, and write a complete solution - with hints in levels before the answer. Use when the user works on olympiad, contest or hard problem-solving questions in algebra, number theory, combinatorics or geometry.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/math-olympiad-coach/SKILL.md"
+    },
+    {
       "id": "math-tutor",
       "name": "Math Tutor",
       "description": "Teaches and solves math problems step by step, explaining the idea behind each step and checking the result. Use when the user asks for help with math homework, exercises, proofs, equations, calculus, algebra, geometry, statistics or wants a math concept explained.",
@@ -280,6 +352,30 @@
       "author": "Wixora-ai",
       "version": "1.1",
       "path": "skills/meeting-summary/SKILL.md"
+    },
+    {
+      "id": "mental-math-coach",
+      "name": "Mental Math Coach",
+      "description": "Teaches fast mental calculation and number sense - tricks for addition, subtraction, multiplication, squares, percentages, fractions and estimation - with short practice drills and feedback. Use when the user wants to calculate faster in their head, improve number sense, or practice quick arithmetic for exams or daily life.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/mental-math-coach/SKILL.md"
+    },
+    {
+      "id": "number-theory-helper",
+      "name": "Number Theory Helper",
+      "description": "Helps with number theory - divisibility, primes, gcd and lcm, the Euclidean algorithm, modular arithmetic, congruences, Diophantine equations, Fermat and Euler theorems and the Chinese remainder theorem - with worked steps and checks. Use when the user asks about remainders, gcd, primes, modular equations or integer solutions.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/number-theory-helper/SKILL.md"
+    },
+    {
+      "id": "numerical-methods-helper",
+      "name": "Numerical Methods Helper",
+      "description": "Helps with numerical methods - root finding, interpolation, numerical integration and differentiation, solving linear systems and ODEs numerically, errors and convergence - with worked iterations and short code when asked. Use when the user needs an approximate solution, asks about Newton's method, bisection, Simpson, Euler or Runge-Kutta, or error analysis.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/numerical-methods-helper/SKILL.md"
     },
     {
       "id": "paper-critic",
@@ -322,6 +418,14 @@
       "path": "skills/presentation-outline-builder/SKILL.md"
     },
     {
+      "id": "probability-helper",
+      "name": "Probability Helper",
+      "description": "Solves counting and probability problems - permutations, combinations, conditional probability, Bayes' theorem, independence, random variables, expected value and common distributions - by choosing a model and checking that the answer is reasonable. Use when the user asks about chances, dice, cards, arrangements, selections, expected value or a probability distribution.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/probability-helper/SKILL.md"
+    },
+    {
       "id": "product-description-writer",
       "name": "Product Description Writer",
       "description": "Writes clear, persuasive product descriptions for online shops and marketplaces - title, short pitch, benefits, features and details - from the facts the user provides. Use when the user asks for a product description, a listing, a product title or wants an existing description improved.",
@@ -344,6 +448,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/prompt-engineer/SKILL.md"
+    },
+    {
+      "id": "proof-writer",
+      "name": "Proof Writer",
+      "description": "Helps write and check mathematical proofs - direct proof, contradiction, contrapositive, induction, cases and construction - with a clear structure, justified steps and no gaps. Use when the user asks to prove a statement, check a proof, understand how to start a proof, or learn proof techniques.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/proof-writer/SKILL.md"
     },
     {
       "id": "proofreader",
@@ -536,6 +648,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/web-ui-builder/SKILL.md"
+    },
+    {
+      "id": "word-problem-solver",
+      "name": "Word Problem Solver",
+      "description": "Solves math word problems by turning the story into variables and equations, solving them, and checking that the answer makes sense in the real situation - ages, speed and distance, mixtures, work, money, percentages, ratios and geometry stories. Use when the user gives a math problem written as a story or asks how to set up an equation from words.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/word-problem-solver/SKILL.md"
     }
   ]
 }
