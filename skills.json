@@ -27,7 +27,7 @@
     },
     {
       "id": "api-designer",
-      "name": "API Designer",
+      "name": "Api Designer",
       "description": "Designs and reviews REST and JSON APIs - resources and endpoints, HTTP methods and status codes, request and response shapes, errors, pagination, versioning, authentication and naming. Use when the user asks to design, document, review or improve an API, an OpenAPI spec, endpoint structure or request and response formats.",
       "author": "Wixora-ai",
       "version": "1.0",
@@ -114,6 +114,22 @@
       "path": "skills/debugging-helper/SKILL.md"
     },
     {
+      "id": "decision-helper",
+      "name": "Decision Helper",
+      "description": "Helps the user make a decision by clarifying the goal, listing options, comparing pros, cons and criteria, and pointing out risks and the next step. Use when the user is stuck choosing between options, such as a job, a purchase, a university, a plan, or says \"what should I do\".",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/decision-helper/SKILL.md"
+    },
+    {
+      "id": "flashcard-maker",
+      "name": "Flashcard Maker",
+      "description": "Turns notes, a chapter, a topic or a word list into flashcards with a question or term on the front and a short answer on the back, ready for spaced repetition. Use when the user asks for flashcards, memorization help, or a way to review key facts, definitions or vocabulary.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/flashcard-maker/SKILL.md"
+    },
+    {
       "id": "formal-email-writer",
       "name": "Formal Email Writer",
       "description": "Writes clear, polite and professional emails from rough notes, or rewrites existing emails to sound more professional. Use when the user asks to write, draft, rewrite or improve an email for work, business, school or official purposes, in any language.",
@@ -139,7 +155,7 @@
     },
     {
       "id": "ielts-toefl-coach",
-      "name": "IELTS and TOEFL Coach",
+      "name": "Ielts Toefl Coach",
       "description": "Coaches for IELTS and TOEFL (and similar English exams) - writing tasks, speaking practice, reading and listening strategy, study plans, and feedback on essays and answers against the public scoring criteria. Use when the user mentions IELTS, TOEFL, an English exam, band score, essay feedback for an exam, or wants a plan or practice for it.",
       "author": "Wixora-ai",
       "version": "1.0",
@@ -152,6 +168,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/interview-coach/SKILL.md"
+    },
+    {
+      "id": "linkedin-profile-writer",
+      "name": "Linkedin Profile Writer",
+      "description": "Writes and improves LinkedIn profiles - headline, About section, experience bullets and skills - using the user's real background and target role. Use when the user asks for a LinkedIn summary, headline, profile review, or wants to present their experience for job search or networking.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/linkedin-profile-writer/SKILL.md"
     },
     {
       "id": "literature-review",
@@ -194,12 +218,60 @@
       "path": "skills/paper-summarizer/SKILL.md"
     },
     {
+      "id": "persian-editor",
+      "name": "Persian Editor",
+      "description": "Edits and proofreads Persian (Farsi) text - spelling, half-space (نیم‌فاصله), punctuation, Persian and English digits, formal versus colloquial tone, and clear sentences. Use when the user asks to fix, polish, formalize or proofread a Persian text, or to convert colloquial Persian to formal writing.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/persian-editor/SKILL.md"
+    },
+    {
+      "id": "presentation-outline-builder",
+      "name": "Presentation Outline Builder",
+      "description": "Builds a slide-by-slide outline for a presentation from a topic, audience and time limit, with a title, key points, speaker notes and visual ideas for each slide. Use when the user asks for a presentation, slides, a pitch or talk structure, or help organizing a seminar or defense.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/presentation-outline-builder/SKILL.md"
+    },
+    {
+      "id": "product-description-writer",
+      "name": "Product Description Writer",
+      "description": "Writes clear, persuasive product descriptions for online shops and marketplaces - title, short pitch, benefits, features and details - from the facts the user provides. Use when the user asks for a product description, a listing, a product title or wants an existing description improved.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/product-description-writer/SKILL.md"
+    },
+    {
+      "id": "project-planner",
+      "name": "Project Planner",
+      "description": "Turns a goal or project idea into a clear plan with milestones, tasks, order, rough time estimates, risks and a first week of action. Use when the user asks to plan a project, break a big goal into steps, make a timeline or roadmap, or organize work for a team or for themselves.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/project-planner/SKILL.md"
+    },
+    {
+      "id": "prompt-engineer",
+      "name": "Prompt Engineer",
+      "description": "Writes and improves prompts for AI models - clear goal, context, constraints, examples and output format - and explains what was changed. Use when the user asks for a better prompt, a system prompt, a prompt template, or says an AI answer was not what they wanted.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/prompt-engineer/SKILL.md"
+    },
+    {
       "id": "proofreader",
       "name": "Proofreader",
       "description": "Proofreads and improves a text: fixes spelling, grammar, punctuation and clarity while keeping the author's voice, and lists what changed. Use when the user asks to proofread, edit, polish, correct or rephrase a text in any language.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/proofreader/SKILL.md"
+    },
+    {
+      "id": "quiz-maker",
+      "name": "Quiz Maker",
+      "description": "Creates quizzes and practice tests from a topic, a text or notes - multiple choice, true/false, short answer - with an answer key and short explanations. Use when the user asks for a quiz, exam questions, a practice test or a way to test themselves on a subject.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/quiz-maker/SKILL.md"
     },
     {
       "id": "regex-helper",
@@ -234,6 +306,14 @@
       "path": "skills/shell-command-helper/SKILL.md"
     },
     {
+      "id": "social-media-writer",
+      "name": "Social Media Writer",
+      "description": "Writes posts, captions, threads and short video scripts for social media (Instagram, X, LinkedIn, Telegram, TikTok) with a strong hook, the right tone and optional hashtags. Use when the user asks for a caption, a post idea, a thread, a content plan or wants an existing post improved.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/social-media-writer/SKILL.md"
+    },
+    {
       "id": "spreadsheet-helper",
       "name": "Spreadsheet Helper",
       "description": "Writes and explains Excel and Google Sheets formulas, fixes formula errors and suggests how to organize data. Use when the user asks for a formula, a pivot table or a function such as VLOOKUP, or asks why a spreadsheet shows an error.",
@@ -258,6 +338,14 @@
       "path": "skills/statistics-helper/SKILL.md"
     },
     {
+      "id": "story-writer",
+      "name": "Story Writer",
+      "description": "Writes and develops short stories, scenes, characters and plot ideas with a clear structure, vivid detail and consistent voice, from the user's idea, genre and length. Use when the user asks for a story, a scene, a character, a plot, a story idea or help continuing or improving their own fiction.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/story-writer/SKILL.md"
+    },
+    {
       "id": "study-planner",
       "name": "Study Planner",
       "description": "Builds a realistic study plan with a weekly schedule, priorities, review sessions and checkpoints. Use when the user wants to prepare for an exam, learn a subject or skill, or organize study time before a deadline.",
@@ -272,6 +360,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/survey-designer/SKILL.md"
+    },
+    {
+      "id": "swot-analyzer",
+      "name": "Swot Analyzer",
+      "description": "Creates a SWOT analysis (strengths, weaknesses, opportunities, threats) for a business, product, project, idea or person, then turns it into priorities and actions. Use when the user asks for a SWOT, a strategic analysis, a business idea evaluation or a comparison of internal and external factors.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/swot-analyzer/SKILL.md"
     },
     {
       "id": "technical-translator",
