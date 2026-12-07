@@ -26,6 +26,22 @@
       "path": "skills/academic-email-writer/SKILL.md"
     },
     {
+      "id": "account-hardening-coach",
+      "name": "Account Hardening Coach",
+      "description": "Coaches ordinary users on protecting their own accounts and devices - strong passwords, password managers, two-factor authentication, recovery options, safe Wi-Fi, updates and backups. Use when the user asks how to be safer online, secure an email or social account, or set up two-factor authentication.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/account-hardening-coach/SKILL.md"
+    },
+    {
+      "id": "ai-app-security-reviewer",
+      "name": "Ai App Security Reviewer",
+      "description": "Reviews the security of apps built on language models and agents the user owns - prompt injection, data leaks, unsafe tool use, API key handling, output handling and abuse limits. Use when the user builds a chatbot, AI agent, RAG system or any app that calls an LLM and asks how to make it safe.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/ai-app-security-reviewer/SKILL.md"
+    },
+    {
       "id": "algebra-solver",
       "name": "Algebra Solver",
       "description": "Solves and explains algebra problems - linear and quadratic equations, inequalities, systems, factoring, polynomials, fractions, exponents, logarithms and absolute values - step by step with a check of every answer. Use when the user needs to solve, simplify, factor or expand an expression, or asks how to solve an equation or inequality.",
@@ -56,6 +72,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/article-writer/SKILL.md"
+    },
+    {
+      "id": "auth-flow-reviewer",
+      "name": "Auth Flow Reviewer",
+      "description": "Reviews login, signup, password reset, sessions, JWT, OAuth and role checks in the user's own app and finds weaknesses with safe fixes. Use when the user builds or checks authentication or authorization, or asks if their login system is secure.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/auth-flow-reviewer/SKILL.md"
     },
     {
       "id": "calculus-helper",
@@ -154,6 +178,14 @@
       "path": "skills/concept-explainer/SKILL.md"
     },
     {
+      "id": "config-hardening-reviewer",
+      "name": "Config Hardening Reviewer",
+      "description": "Reviews server and deployment configuration the user owns - Nginx, Apache, SSH, Docker, docker-compose, Kubernetes, cloud storage and firewall rules - and suggests safer settings. Use when the user shares a config file or asks how to harden a server or deployment.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/config-hardening-reviewer/SKILL.md"
+    },
+    {
       "id": "conversation-partner",
       "name": "Conversation Partner",
       "description": "Acts as a patient conversation partner for practicing a foreign language, with natural dialogue at the learner's level, gentle corrections and short feedback. Use when the user wants to practice speaking or writing in English or another language, asks for a role-play (restaurant, interview, travel, office), or wants their mistakes corrected as they chat.",
@@ -168,6 +200,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/cover-letter-writer/SKILL.md"
+    },
+    {
+      "id": "crypto-and-password-advisor",
+      "name": "Crypto And Password Advisor",
+      "description": "Advises on safe use of hashing, encryption, passwords, random numbers, TLS and key storage in the user's own code. Use when the user asks which algorithm to use, how to store passwords, how to encrypt data, or whether their crypto code is safe.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/crypto-and-password-advisor/SKILL.md"
     },
     {
       "id": "data-analyst",
@@ -208,6 +248,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/decision-helper/SKILL.md"
+    },
+    {
+      "id": "dependency-risk-checker",
+      "name": "Dependency Risk Checker",
+      "description": "Helps check the packages and libraries a project uses for known vulnerabilities, outdated versions, risky licenses and supply-chain risks, and plans safe updates. Use when the user shares package.json, requirements.txt, a lock file or asks if their dependencies are safe.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/dependency-risk-checker/SKILL.md"
     },
     {
       "id": "differential-equations-helper",
@@ -450,12 +498,28 @@
       "path": "skills/persian-editor/SKILL.md"
     },
     {
+      "id": "phishing-scam-checker",
+      "name": "Phishing Scam Checker",
+      "description": "Helps the user judge whether a message, email, link, SMS, website or offer looks like phishing or a scam, explains the warning signs and what to do next. Use when the user pastes a suspicious message or asks if something is safe to click or pay.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/phishing-scam-checker/SKILL.md"
+    },
+    {
       "id": "presentation-outline-builder",
       "name": "Presentation Outline Builder",
       "description": "Builds a slide-by-slide outline for a presentation from a topic, audience and time limit, with a title, key points, speaker notes and visual ideas for each slide. Use when the user asks for a presentation, slides, a pitch or talk structure, or help organizing a seminar or defense.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/presentation-outline-builder/SKILL.md"
+    },
+    {
+      "id": "privacy-data-protection-reviewer",
+      "name": "Privacy Data Protection Reviewer",
+      "description": "Reviews how an app or project collects, stores and shares personal data and suggests privacy-by-design improvements - data minimization, consent, retention, encryption, deletion and access. Use when the user asks about user privacy, GDPR-style rules, what data to store, or how to protect personal data.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/privacy-data-protection-reviewer/SKILL.md"
     },
     {
       "id": "probability-helper",
@@ -560,6 +624,22 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/resume-builder/SKILL.md"
+    },
+    {
+      "id": "secrets-leak-responder",
+      "name": "Secrets Leak Responder",
+      "description": "Guides the user when a password, API key, token or private key was exposed (pushed to GitHub, pasted in chat, logged, shared). Gives the order of steps to contain it, rotate it and prevent it again. Use when the user says a key or secret leaked or asks how to keep secrets out of code.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/secrets-leak-responder/SKILL.md"
+    },
+    {
+      "id": "security-incident-responder",
+      "name": "Security Incident Responder",
+      "description": "Guides the user through a suspected security incident on their own account, website or server - hacked account, strange logins, defaced site, malware warning, data leak. Gives calm step-by-step containment, recovery and notification advice. Use when the user says they were hacked or something suspicious is happening.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/security-incident-responder/SKILL.md"
     },
     {
       "id": "security-reviewer",
@@ -690,6 +770,14 @@
       "path": "skills/thesis-proposal-writer/SKILL.md"
     },
     {
+      "id": "threat-modeler",
+      "name": "Threat Modeler",
+      "description": "Builds a defensive threat model for the user's own app, API or system - assets, trust boundaries, likely threats and mitigations. Use when the user designs a new feature, asks what could go wrong security-wise, or wants a security plan before building.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/threat-modeler/SKILL.md"
+    },
+    {
       "id": "trigonometry-helper",
       "name": "Trigonometry Helper",
       "description": "Helps with trigonometry - the unit circle, radians and degrees, exact values, identities, trigonometric equations and inequalities, graphs of sine and cosine, inverse functions, and the laws of sines and cosines - and checks every solution. Use when the user asks to prove an identity, solve a trig equation, find exact values, or sketch or analyze a trigonometric function.",
@@ -704,6 +792,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/vocabulary-builder/SKILL.md"
+    },
+    {
+      "id": "web-security-headers-helper",
+      "name": "Web Security Headers Helper",
+      "description": "Helps set up browser-side protections for a website the user owns - HTTP security headers, Content-Security-Policy, CORS, cookie flags and CSRF protection. Use when the user asks about CSP, CORS errors, cookie settings, clickjacking, XSS protection or headers for their site.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/web-security-headers-helper/SKILL.md"
     },
     {
       "id": "web-ui-builder",
