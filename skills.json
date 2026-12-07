@@ -122,12 +122,28 @@
       "path": "skills/coding-tutor/SKILL.md"
     },
     {
+      "id": "combinatorics-helper",
+      "name": "Combinatorics Helper",
+      "description": "Helps with counting problems beyond the basics - rule of sum and product, arrangements with repetition, circular arrangements, stars and bars, binomial identities, inclusion-exclusion, derangements, the pigeonhole principle, recurrences, generating functions, and double counting. Use when the user asks how many ways something can be done, wants a counting argument or identity proved, or works on contest or discrete math counting.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/combinatorics-helper/SKILL.md"
+    },
+    {
       "id": "commit-message-writer",
       "name": "Commit Message Writer",
       "description": "Writes clear git commit messages and pull request descriptions from a diff or a description of changes, using a short summary line and a helpful body. Use when the user asks for a commit message, a PR title or description, or a changelog entry.",
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/commit-message-writer/SKILL.md"
+    },
+    {
+      "id": "complex-numbers-helper",
+      "name": "Complex Numbers Helper",
+      "description": "Helps with complex numbers - algebraic, polar and exponential forms, conjugates, modulus and argument, de Moivre's theorem, nth roots and roots of unity, quadratic and polynomial equations over the complex numbers, and geometry in the complex plane. Use when the user works with i, a complex equation, powers or roots of a complex number, or sets of points described by complex conditions.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/complex-numbers-helper/SKILL.md"
     },
     {
       "id": "concept-explainer",
@@ -250,6 +266,14 @@
       "path": "skills/formula-sheet-maker/SKILL.md"
     },
     {
+      "id": "function-analyzer",
+      "name": "Function Analyzer",
+      "description": "Analyzes a function step by step - domain, range, intercepts, symmetry, asymptotes, increasing and decreasing intervals, extrema, concavity and inflection points - and describes or tabulates its graph. Use when the user asks to study a function, find its domain or range, sketch a graph, find asymptotes, or describe how a function behaves.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/function-analyzer/SKILL.md"
+    },
+    {
       "id": "geometry-helper",
       "name": "Geometry Helper",
       "description": "Helps with plane and solid geometry, trigonometry and coordinate geometry - angles, triangles, circles, areas, volumes, similarity, the Pythagorean theorem, trigonometric ratios, lines and conics - with a clear description of the figure and each reasoning step. Use when the user asks a geometry problem, a proof about a figure, an area or volume, or a trigonometry or coordinate problem.",
@@ -362,6 +386,14 @@
       "path": "skills/mental-math-coach/SKILL.md"
     },
     {
+      "id": "multivariable-calculus-helper",
+      "name": "Multivariable Calculus Helper",
+      "description": "Helps with multivariable and vector calculus - functions of several variables, limits, partial derivatives, the gradient, directional derivatives, chain rule, tangent planes, extrema, double and triple integrals, polar, cylindrical and spherical coordinates, line and surface integrals, and the theorems of Green, Stokes and Gauss. Use when the user works with functions of two or three variables or vector fields.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/multivariable-calculus-helper/SKILL.md"
+    },
+    {
       "id": "number-theory-helper",
       "name": "Number Theory Helper",
       "description": "Helps with number theory - divisibility, primes, gcd and lcm, the Euclidean algorithm, modular arithmetic, congruences, Diophantine equations, Fermat and Euler theorems and the Chinese remainder theorem - with worked steps and checks. Use when the user asks about remainders, gcd, primes, modular equations or integer solutions.",
@@ -376,6 +408,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/numerical-methods-helper/SKILL.md"
+    },
+    {
+      "id": "optimization-helper",
+      "name": "Optimization Helper",
+      "description": "Helps solve optimization problems - maximum and minimum values with and without constraints, Lagrange multipliers, applied word problems such as maximum area or minimum cost, convexity, and linear programming with the graphical method and the corner-point idea. Use when the user wants to maximize or minimize something, find the best choice under constraints, or set up a linear program.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/optimization-helper/SKILL.md"
     },
     {
       "id": "paper-critic",
@@ -490,6 +530,14 @@
       "path": "skills/readme-writer/SKILL.md"
     },
     {
+      "id": "real-analysis-helper",
+      "name": "Real Analysis Helper",
+      "description": "Helps with real analysis - epsilon-delta and epsilon-N proofs, supremum and infimum, completeness, Cauchy sequences, continuity and uniform continuity, differentiability, Riemann integrability and convergence of sequences of functions - with careful definitions, scratch work and rigorous proofs. Use when the user must prove a limit or continuity from the definition, or asks for an analysis proof or counterexample.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/real-analysis-helper/SKILL.md"
+    },
+    {
       "id": "regex-helper",
       "name": "Regex Helper",
       "description": "Writes, explains, tests and fixes regular expressions for matching, extracting and replacing text in any language or tool (JavaScript, Python, PCRE, grep, sed, SQL, editors). Use when the user needs a regex for a pattern, wants an existing regex explained, or says a regex does not match, matches too much, or is slow.",
@@ -520,6 +568,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/security-reviewer/SKILL.md"
+    },
+    {
+      "id": "sequences-and-series-helper",
+      "name": "Sequences And Series Helper",
+      "description": "Helps with sequences and series - arithmetic and geometric sequences, recursive definitions, closed forms, sigma notation, sums, telescoping, infinite geometric series, limits of sequences and basic convergence tests. Use when the user asks for the nth term, a sum, a pattern in a sequence, a recurrence, or whether a series converges.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/sequences-and-series-helper/SKILL.md"
     },
     {
       "id": "shell-command-helper",
@@ -632,6 +688,14 @@
       "author": "Wixora-ai",
       "version": "1.0",
       "path": "skills/thesis-proposal-writer/SKILL.md"
+    },
+    {
+      "id": "trigonometry-helper",
+      "name": "Trigonometry Helper",
+      "description": "Helps with trigonometry - the unit circle, radians and degrees, exact values, identities, trigonometric equations and inequalities, graphs of sine and cosine, inverse functions, and the laws of sines and cosines - and checks every solution. Use when the user asks to prove an identity, solve a trig equation, find exact values, or sketch or analyze a trigonometric function.",
+      "author": "Wixora-ai",
+      "version": "1.0",
+      "path": "skills/trigonometry-helper/SKILL.md"
     },
     {
       "id": "vocabulary-builder",
